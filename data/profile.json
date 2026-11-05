@@ -13,17 +13,31 @@
   "summary": "Profissional de TI formado em Ciência da Computação, com experiência em suporte corporativo, Service Desk, diagnóstico remoto e documentação técnica. Atuo no atendimento a usuários, no suporte a aplicações e na melhoria de atividades recorrentes com scripts e automação.",
   "experience": [
     {
-      "company": "SONDA IT",
-      "role": "Analista de Suporte de TI / Service Desk",
-      "detail": "Agente 1A · Atendimento remoto corporativo",
-      "period": "jan/2023 – atual",
-      "start": "2023-01",
+      "company": "TIVIT",
+      "role": "Técnico de Suporte I / Service Desk",
+      "detail": "Atendimento remoto corporativo",
+      "period": "ago/2026 – atual",
+      "start": "2026-08",
       "responsibilities": [
         "Atendimento remoto, registro, diagnóstico, resolução e acompanhamento de incidentes e requisições, considerando prioridade, impacto e prazos de SLA.",
         "Suporte a Windows, Microsoft 365, VPN, proxy, impressoras, scanners e aplicações corporativas, incluindo sistemas utilizados no setor de saúde.",
         "Coleta de evidências, documentação de testes e soluções e escalonamento para equipes presenciais, infraestrutura, redes ou especialistas.",
         "Criação de procedimentos, scripts e ferramentas internas para padronizar registros e melhorar atividades recorrentes do Service Desk."
       ]
+    },
+    {
+      "company": "SONDA IT",
+      "role": "Analista de Suporte de TI / Service Desk",
+      "detail": "Agente 1A · Atendimento remoto corporativo",
+      "period": "jan/2023 – ago/2026",
+      "start": "2023-01",
+      "responsibilities": [
+        "Atendimento remoto, registro, diagnóstico, resolução e acompanhamento de incidentes e requisições, considerando prioridade, impacto e prazos de SLA.",
+        "Suporte a Windows, Microsoft 365, VPN, proxy, impressoras, scanners e aplicações corporativas, incluindo sistemas utilizados no setor de saúde.",
+        "Coleta de evidências, documentação de testes e soluções e escalonamento para equipes presenciais, infraestrutura, redes ou especialistas.",
+        "Criação de procedimentos, scripts e ferramentas internas para padronizar registros e melhorar atividades recorrentes do Service Desk."
+      ],
+      "end": "2026-08"
     },
     {
       "company": "SONDA IT",

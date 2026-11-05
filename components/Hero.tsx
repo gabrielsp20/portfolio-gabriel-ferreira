@@ -42,9 +42,9 @@ export function Hero() {
             <dd>Suporte de TI e Service Desk</dd>
           </div>
           <div>
-            <dt>Experiência corporativa</dt>
+            <dt>Trabalho atual</dt>
             <dd>
-              SONDA IT <span>desde maio de 2022</span>
+              TIVIT <span>desde agosto de 2026</span>
             </dd>
           </div>
           <div>

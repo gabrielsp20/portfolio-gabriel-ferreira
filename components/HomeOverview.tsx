@@ -18,7 +18,7 @@ export function HomeOverview() {
           </div>
           <div className="section-copy">
             <p>
-              Na SONDA IT, atuo no suporte remoto a usuários e aplicações
+              Na TIVIT, atuo no suporte remoto a usuários e aplicações
               corporativas. Investigo incidentes, documento os testes e
               acompanho a solução ou o encaminhamento para a equipe responsável.
             </p>
@@ -28,8 +28,8 @@ export function HomeOverview() {
               à melhoria dos processos de TI.
             </p>
             <p className="inline-fact">
-              SONDA IT · Técnico de Suporte desde mai/2022 · Analista desde
-              jan/2023
+              TIVIT · Técnico de Suporte I / Service Desk · Desde
+              ago/2026
             </p>
             <Link className="text-link" href="/experiencia">
               Ver trajetória e formação <span aria-hidden="true">→</span>
