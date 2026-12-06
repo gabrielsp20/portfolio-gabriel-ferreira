@@ -1,19 +1,22 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import profile from "../data/profile.json";
 
 export function Hero() {
   return (
     <section className="hero container" aria-labelledby="titulo-principal">
       <div className="hero-copy">
-        <p className="eyebrow">Gabriel Ferreira · Analista de Suporte de TI</p>
+        <p className="eyebrow">
+          Gabriel Ferreira · Suporte de TI e Infraestrutura
+        </p>
         <h1 id="titulo-principal">
           Experiência no suporte.
           <br />
           Automação na prática.
         </h1>
         <p className="hero-description">
-          Atendimento, diagnóstico e documentação para a rotina de TI. Scripts e
-          melhoria de processos para fazer essa rotina evoluir.
+          Mais de 10 mil chamados atendidos em Service Desk corporativo.
+          Diagnóstico de estações Windows, Active Directory e rede, e automação
+          em PowerShell para tornar a rotina mais rápida e segura.
         </p>
         <div className="actions">
           <a
@@ -39,7 +42,7 @@ export function Hero() {
         <dl>
           <div>
             <dt>Atuação</dt>
-            <dd>Suporte de TI e Service Desk</dd>
+            <dd>Service Desk, infraestrutura Windows e automação</dd>
           </div>
           <div>
             <dt>Trabalho atual</dt>

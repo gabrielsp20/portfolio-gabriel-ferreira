@@ -1,4 +1,4 @@
-﻿# Gabriel Ferreira — site profissional
+# Gabriel Ferreira — site profissional
 
 Site em [www.gabrielsferreira.com.br](https://www.gabrielsferreira.com.br), com apresentação profissional, trajetória, competências, formação e contato. Identidade clássica em verde e areia, com Manrope no corpo e Cormorant Garamond nos títulos e no monograma GF.
 
@@ -33,18 +33,11 @@ Consulte `AGENTS.md` e a documentação instalada em `node_modules/next/dist/doc
 - `public/documentos/curriculo-gabriel-ferreira.pdf`: currículo público, com endereço de download preservado.
 - `scripts/build_resume.py`: geração do currículo a partir dos dados profissionais. Requer Python e ReportLab; execute `python scripts/build_resume.py` e confira visualmente o PDF antes de publicar.
 
-## Retirada dos projetos
+## Automações e números
 
-A versão pública não apresenta projetos, estudos de caso ou capturas de aplicações. As rotas `/projetos` e `/projetos/[slug]` foram removidas e recebem o 404 nativo do Next.js. Sitemap e dados estruturados incluem apenas as páginas e informações profissionais pertinentes.
+A seção "Automação na prática" (início e Experiência) apresenta ferramentas de suporte em formato problema → solução → status, a partir de `profile.automations`. O código das ferramentas usadas em ambiente corporativo não é publicado, e nenhuma informação interna de clientes aparece no site. Os números da faixa de destaques vêm de `profile.highlights`.
 
-Os arquivos anteriores continuam recuperáveis pelo histórico Git. Para consultar o conteúdo de uma versão anterior sem republicá-lo:
-
-```bash
-git log --all -- app/projetos data/projects.ts public/images/projetos
-git show <commit>:data/projects.ts
-```
-
-Cópias locais, ferramentas e resultados de QA ficam em diretórios ignorados pelo Git e fora de `public/`.
+As antigas rotas `/projetos` e `/projetos/[slug]` (aplicações de desenvolvimento) continuam removidas e recuperáveis pelo histórico Git.
 
 ## Acessibilidade
 

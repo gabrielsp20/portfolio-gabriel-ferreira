@@ -1,28 +1,28 @@
 {
   "name": "Gabriel Ferreira",
   "fullName": "Gabriel Silva Ferreira",
-  "role": "Analista de Suporte de TI / Service Desk",
+  "role": "Suporte de TI · Infraestrutura Windows · Automação",
   "email": "gabriel.2110sp@gmail.com",
   "phone": "(11) 95431-0182",
   "location": "Vitória da Conquista, Bahia",
-  "availability": "Oportunidades remotas e presenciais",
+  "availability": "Remoto, ou presencial e híbrido em Vitória da Conquista",
   "site": "https://www.gabrielsferreira.com.br",
   "linkedin": "https://www.linkedin.com/in/gabriel-ferreira-387070204/",
   "github": "https://github.com/gabrielsp20",
   "resume": "/documentos/curriculo-gabriel-ferreira.pdf",
-  "summary": "Profissional de TI formado em Ciência da Computação, com experiência em suporte corporativo, Service Desk, diagnóstico remoto e documentação técnica. Atuo no atendimento a usuários, no suporte a aplicações e na melhoria de atividades recorrentes com scripts e automação.",
+  "summary": "Profissional de TI formado em Ciência da Computação, com mais de quatro anos no suporte corporativo e mais de 10 mil chamados atendidos em Service Desk. Atuo no diagnóstico remoto de estações Windows, Active Directory, rede e aplicações corporativas, com documentação técnica e escalonamento orientado por SLA. Desenvolvo automações em PowerShell para manutenção de estações e tarefas recorrentes, com validação, simulação antes da execução e registro em log.",
   "experience": [
     {
       "company": "TIVIT",
       "role": "Técnico de Suporte I / Service Desk",
-      "detail": "Atendimento remoto corporativo",
+      "detail": "Atendimento remoto corporativo · Setor de saúde",
       "period": "ago/2026 – atual",
       "start": "2026-08",
       "responsibilities": [
-        "Atendimento remoto, registro, diagnóstico, resolução e acompanhamento de incidentes e requisições, considerando prioridade, impacto e prazos de SLA.",
-        "Suporte a Windows, Microsoft 365, VPN, proxy, impressoras, scanners e aplicações corporativas, incluindo sistemas utilizados no setor de saúde.",
-        "Coleta de evidências, documentação de testes e soluções e escalonamento para equipes presenciais, infraestrutura, redes ou especialistas.",
-        "Criação de procedimentos, scripts e ferramentas internas para padronizar registros e melhorar atividades recorrentes do Service Desk."
+        "Diagnóstico e resolução remota de incidentes e requisições em estações Windows, Microsoft 365, VPN, impressoras, scanners e aplicações corporativas, dentro dos prazos de SLA.",
+        "Uso diário de Active Directory e LAPS, análise de domínio e validação de requisitos corporativos das estações.",
+        "Acesso remoto via Configuration Manager, instalação e configuração de softwares e escalonamento para o time de campo com evidências e testes documentados.",
+        "Criação de scripts e ferramentas internas para padronizar registros, encaminhamentos e tarefas recorrentes do Service Desk."
       ]
     },
     {
@@ -32,10 +32,10 @@
       "period": "jan/2023 – ago/2026",
       "start": "2023-01",
       "responsibilities": [
-        "Atendimento remoto, registro, diagnóstico, resolução e acompanhamento de incidentes e requisições, considerando prioridade, impacto e prazos de SLA.",
-        "Suporte a Windows, Microsoft 365, VPN, proxy, impressoras, scanners e aplicações corporativas, incluindo sistemas utilizados no setor de saúde.",
-        "Coleta de evidências, documentação de testes e soluções e escalonamento para equipes presenciais, infraestrutura, redes ou especialistas.",
-        "Criação de procedimentos, scripts e ferramentas internas para padronizar registros e melhorar atividades recorrentes do Service Desk."
+        "Mais de 10 mil chamados atendidos no período; 2º lugar da equipe em chamados encerrados em um mês.",
+        "Atendimento remoto de incidentes e requisições com priorização por impacto e SLA, em Windows, Microsoft 365, VPN, proxy, periféricos e sistemas do setor de saúde.",
+        "Diagnóstico de rede, perfis de usuário, permissões e acessos, com coleta de evidências e escalonamento para campo, infraestrutura, redes ou especialistas.",
+        "Criação de procedimentos, scripts e ferramentas internas para padronizar o fechamento e o encaminhamento de chamados e a manutenção de estações."
       ],
       "end": "2026-08"
     },
@@ -86,35 +86,35 @@
   "skills": [
     {
       "title": "Suporte e operação",
-      "description": "Diagnóstico, atendimento e acompanhamento dos incidentes que afetam a rotina dos usuários.",
+      "description": "Diagnóstico, atendimento e acompanhamento dos incidentes que afetam a rotina dos usuários, com foco em SLA e documentação.",
       "items": [
         "Windows e Microsoft 365",
-        "Service Desk e plataformas ITSM",
-        "Suporte a aplicações",
-        "VPN, proxy e periféricos",
-        "Documentação e escalonamento"
+        "Service Desk e plataformas ITSM (Freshservice)",
+        "Suporte a aplicações corporativas",
+        "Impressoras, scanners e periféricos",
+        "Documentação técnica e escalonamento"
+      ]
+    },
+    {
+      "title": "Infraestrutura e redes",
+      "description": "Administração e diagnóstico do ambiente Windows corporativo, do domínio à conectividade das estações.",
+      "items": [
+        "Active Directory, domínio e GPO",
+        "LAPS e BitLocker",
+        "DNS, TCP/IP, portas e VPN/proxy",
+        "WinRM, WMI/CIM e DISM",
+        "Acesso remoto e Configuration Manager"
       ]
     },
     {
       "title": "Automação",
-      "description": "Scripts e padronização de procedimentos para organizar tarefas recorrentes de TI.",
+      "description": "Scripts e ferramentas para tornar tarefas recorrentes de TI mais rápidas, padronizadas e seguras.",
       "items": [
-        "PowerShell",
+        "PowerShell (Runspaces, WinForms, WMI)",
         "Python",
-        "Processamento em lote",
-        "APIs REST",
-        "Padronização de processos"
-      ]
-    },
-    {
-      "title": "Desenvolvimento e dados",
-      "description": "Conhecimentos de programação e bancos de dados que complementam minha atuação em suporte e automação.",
-      "items": [
-        "JavaScript e TypeScript",
-        "React e Next.js",
-        "HTML e CSS",
-        "SQL, PostgreSQL e Supabase",
-        "Git e GitHub"
+        "Processamento em lote e logs",
+        "APIs REST e JSON",
+        "Git e GitHub · SQL · JavaScript/TypeScript"
       ]
     }
   ],
@@ -138,6 +138,58 @@
     {
       "title": "Melhorar a rotina",
       "description": "Identificar repetições e avaliar onde procedimentos ou scripts podem ajudar."
+    }
+  ],
+  "highlights": [
+    {
+      "value": "10 mil+",
+      "label": "chamados atendidos em Service Desk corporativo"
+    },
+    {
+      "value": "4+ anos",
+      "label": "em suporte corporativo, desde 2022"
+    },
+    {
+      "value": "2º lugar",
+      "label": "da equipe em chamados encerrados em um mês, na SONDA"
+    }
+  ],
+  "automations": [
+    {
+      "title": "Manutenção remota em massa",
+      "stack": "PowerShell 5.1 · Windows Forms · Runspaces · WMI",
+      "problem": "Executar manutenção em várias estações corporativas, uma por vez, consome horas de atendimento.",
+      "solution": "Ferramenta com interface que valida cada máquina antes de agir, executa as rotinas de limpeza em paralelo e grava um log individual por estação.",
+      "status": "Testada em ambiente local e simulado; código privado por envolver ambiente corporativo."
+    },
+    {
+      "title": "Limpeza controlada de perfis locais",
+      "stack": "PowerShell 5.1",
+      "problem": "Perfis antigos e temporários ocupam disco e deixam as estações lentas, mas apagar perfis sem critério é arriscado.",
+      "solution": "Script com lista de usuários protegidos, checagem de último uso, detecção de perfil carregado, modo de simulação, limpeza do registro e relatório de espaço liberado.",
+      "status": "Concluído e disponibilizado."
+    },
+    {
+      "title": "Limpeza de disco de estações",
+      "stack": "PowerShell 5.1",
+      "problem": "Falta de espaço é uma causa recorrente de chamados de lentidão e falha de atualização.",
+      "solution": "Rotina que limpa temporários, caches de navegador, resíduos do Windows Update e do Delivery Optimization e dumps, com log do resultado. A Lixeira fica fora por padrão, por segurança.",
+      "status": "Concluído e refinado."
+    },
+    {
+      "title": "Automação de chamados em lote",
+      "stack": "Extensão Chrome (Manifest V3) · JavaScript",
+      "problem": "Operações repetitivas em dezenas de chamados no ITSM tomam tempo e geram erros de digitação.",
+      "solution": "Extensão que importa planilhas, monta filas, preenche formulários, registra cada operação e reprocessa as falhas.",
+      "status": "138 testes locais aprovados; piloto em produção pendente."
+    },
+    {
+      "title": "Gerador de encaminhamentos e encerramentos",
+      "stack": "HTML · CSS · JavaScript",
+      "problem": "Textos de escalonamento e fechamento escritos do zero saem incompletos e fora do padrão.",
+      "solution": "Aplicação web que monta, padroniza, copia e guarda os textos técnicos dos chamados, com rascunhos e histórico no navegador.",
+      "status": "Publicado no GitHub Pages.",
+      "link": "https://github.com/gabrielsp20/gerador-field"
     }
   ]
 }

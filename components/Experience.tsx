@@ -1,4 +1,5 @@
-﻿import profile from "../data/profile.json";
+import profile from "../data/profile.json";
+import { Automations } from "./Automations";
 
 export function Experience() {
   return (
@@ -64,22 +65,22 @@ export function Experience() {
           </ol>
         </div>
       </section>
-      <section
-        className="section container split-section"
-        aria-labelledby="formacao"
-      >
-        <div>
-          <p className="eyebrow">Formação acadêmica</p>
-          <h2 id="formacao">Ciência da Computação.</h2>
+      <Automations />
+      <section className="section section-soft" aria-labelledby="formacao">
+        <div className="container split-section">
+          <div>
+            <p className="eyebrow">Formação acadêmica</p>
+            <h2 id="formacao">Ciência da Computação.</h2>
+          </div>
+          <article className="education">
+            <p className="status-label">
+              {profile.education.status} · {profile.education.completion}
+            </p>
+            <h3>{profile.education.course}</h3>
+            <p>{profile.education.institution}</p>
+            <p>{profile.education.period}</p>
+          </article>
         </div>
-        <article className="education">
-          <p className="status-label">
-            {profile.education.status} · {profile.education.completion}
-          </p>
-          <h3>{profile.education.course}</h3>
-          <p>{profile.education.institution}</p>
-          <p>{profile.education.period}</p>
-        </article>
       </section>
     </>
   );

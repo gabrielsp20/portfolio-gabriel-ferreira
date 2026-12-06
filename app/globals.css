@@ -894,3 +894,97 @@ main:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+/* Números e automações */
+.highlights {
+  border-top: 1px solid var(--border-subtle);
+  background: var(--surface-inverse);
+  color: var(--text-inverse);
+}
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding-block: 2.4rem;
+}
+.highlights-grid > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.35rem;
+  border-left: 1px solid var(--accent-detail);
+  padding-left: 1.2rem;
+}
+.highlights-grid dd {
+  color: var(--brand-on-dark);
+  font-family: var(--font-cormorant-garamond), Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.highlights-grid dt {
+  font-size: 0.9rem;
+  color: var(--text-inverse);
+}
+.section-intro {
+  max-width: 64ch;
+  margin-top: 1.2rem;
+  color: var(--text-secondary);
+}
+.automation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+.automation-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-top: 1px solid var(--text-primary);
+  padding-top: 1.3rem;
+}
+.automation-card h3 {
+  margin-top: 0.75rem;
+}
+.automation-stack {
+  margin-block: 0.5rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+.automation-card dl {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+.automation-card dl > div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.7rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.automation-card dt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+.automation-card dd {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+@media (max-width: 767px) {
+  .highlights-grid,
+  .automation-grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+  .highlights-grid dd {
+    font-size: 2.2rem;
+  }
+  .automation-card dl > div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

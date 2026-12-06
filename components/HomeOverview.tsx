@@ -1,5 +1,6 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import profile from "../data/profile.json";
+import { Automations } from "./Automations";
 import { WorkPrinciples } from "./WorkPrinciples";
 
 export function HomeOverview() {
@@ -19,17 +20,18 @@ export function HomeOverview() {
           <div className="section-copy">
             <p>
               Na TIVIT, atuo no suporte remoto a usuários e aplicações
-              corporativas. Investigo incidentes, documento os testes e
-              acompanho a solução ou o encaminhamento para a equipe responsável.
+              corporativas do setor de saúde: estações Windows, Active
+              Directory, LAPS e acesso remoto, com testes documentados e
+              encaminhamento para a equipe responsável quando necessário.
             </p>
             <p>
-              A trajetória começou na manutenção de dispositivos e no contato
-              direto com clientes. Hoje, essa base se conecta ao Service Desk e
-              à melhoria dos processos de TI.
+              Antes, foram mais de quatro anos na SONDA, onde passei de 10 mil
+              chamados atendidos e cheguei ao 2º lugar da equipe em chamados
+              encerrados em um mês. A trajetória começou na manutenção de
+              dispositivos e no contato direto com clientes.
             </p>
             <p className="inline-fact">
-              TIVIT · Técnico de Suporte I / Service Desk · Desde
-              ago/2026
+              TIVIT · Técnico de Suporte I / Service Desk · Desde ago/2026
             </p>
             <Link className="text-link" href="/experiencia">
               Ver trajetória e formação <span aria-hidden="true">→</span>
@@ -37,7 +39,8 @@ export function HomeOverview() {
           </div>
         </div>
       </section>
-      <section className="section" aria-labelledby="competencias">
+      <Automations />
+      <section className="section section-soft" aria-labelledby="competencias">
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Competências</p>
@@ -64,10 +67,7 @@ export function HomeOverview() {
           </Link>
         </div>
       </section>
-      <section
-        className="section section-soft"
-        aria-labelledby="forma-trabalho"
-      >
+      <section className="section" aria-labelledby="forma-trabalho">
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Forma de trabalho</p>
@@ -89,9 +89,10 @@ export function HomeOverview() {
           </div>
           <div className="section-copy">
             <p>
-              Busco oportunidades em suporte, aplicações, automação e
-              desenvolvimento. Meu currículo reúne a trajetória, a formação e as
-              competências.
+              Busco oportunidades em suporte N2, infraestrutura e automação, em
+              formato remoto ou em Vitória da Conquista, e avalio mudança para a
+              oportunidade certa. Meu currículo reúne a trajetória, a formação e
+              as competências.
             </p>
             <div className="actions">
               <Link className="button button-primary" href="/contato">
