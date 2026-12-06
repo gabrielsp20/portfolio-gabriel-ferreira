@@ -54,6 +54,15 @@ def section(title):
 def page(canvas, doc):
     canvas.saveState()
     width, height = A4
+    if doc.page > 1:
+        canvas.setStrokeColor(BORDER)
+        canvas.line(36, 32, width - 36, 32)
+        canvas.setFillColor(SECONDARY)
+        canvas.setFont("Helvetica", 8)
+        canvas.drawString(36, 20, "Gabriel Ferreira | Currículo profissional")
+        canvas.drawRightString(width - 36, 20, f"{doc.page}")
+        canvas.restoreState()
+        return
     canvas.setFillColor(SAND)
     canvas.rect(0, height - 127, width, 127, fill=1, stroke=0)
     canvas.setFillColor(GREEN)
@@ -73,7 +82,7 @@ def page(canvas, doc):
     canvas.restoreState()
 
 
-story = [p(clean(profile["fullName"]), "name"), p("Suporte de TI | Service Desk | Automação | Suporte a Aplicações", "role")]
+story = [p(clean(profile["fullName"]), "name"), p("Suporte de TI | Service Desk | Infraestrutura Windows | Automação com PowerShell", "role")]
 story.append(p(clean(profile["location"]) + " | " + clean(profile["phone"]), "contact"))
 story.append(p(f'<link href="mailto:{profile["email"]}">{profile["email"]}</link> | '
                f'<link href="{profile["linkedin"]}"><u>LinkedIn</u></link> | '
@@ -82,16 +91,25 @@ story.append(p(f'<link href="mailto:{profile["email"]}">{profile["email"]}</link
 story.append(Spacer(1, 9))
 story += section("RESUMO PROFISSIONAL")
 story.append(p(clean(profile["summary"])))
+story.append(p("<b>Destaques:</b> " + clean("; ".join(f'{h["value"]} {h["label"]}' for h in profile["highlights"])) + "."))
 story += section("COMPETÊNCIAS TÉCNICAS")
 for group in profile["skills"]:
     story.append(p(f'<b>{clean(group["title"])}:</b> ' + clean(", ".join(group["items"])) + "."))
 story.append(p("<b>Métodos de trabalho:</b> investigação de falhas, coleta de evidências, comunicação com usuários, documentação técnica, escalonamento e melhoria de processos."))
 story += section("EXPERIÊNCIA PROFISSIONAL")
+early = [job for job in profile["experience"] if job["start"] < "2022"]
 for job in profile["experience"]:
+    if job in early:
+        continue
     content = [p(f'{clean(job["company"])} | {clean(job["period"])}', "company"), p(f'{clean(job["role"])} | {clean(job["detail"])}', "job")]
     content += [p("• " + clean(item), "bullet") for item in job["responsibilities"]]
     content.append(Spacer(1, 4))
     story.append(KeepTogether(content))
+if early:
+    story.append(p("<b>Início de carreira (2018 - 2021):</b> " + clean("; ".join(f'{j["role"]}, {j["company"]} ({j["period"]})' for j in early)) + ". Diagnóstico de falhas, troca de componentes, reinstalação de software e atendimento direto ao cliente."))
+story += section("AUTOMAÇÕES DESENVOLVIDAS")
+for item in profile["automations"]:
+    story.append(p(f'• <b>{clean(item["title"])}</b> ({clean(item["stack"])}): ' + clean(item["solution"]) + " " + clean(item["status"]), "bullet"))
 story += section("FORMAÇÃO ACADÊMICA")
 education = profile["education"]
 story.append(p(f'<b>{clean(education["course"])}</b><br/>{clean(education["institution"])} | {clean(education["period"])} | {clean(education["status"])}'))

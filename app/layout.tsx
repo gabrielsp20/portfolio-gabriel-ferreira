@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Gabriel Ferreira: suporte de TI, Service Desk, diagnóstico, documentação e automação de rotinas profissionais.",
+    "Gabriel Ferreira: suporte de TI, Service Desk, infraestrutura Windows, Active Directory e automação em PowerShell.",
 
   authors: [
     {
@@ -38,12 +38,13 @@ export const metadata: Metadata = {
 
   creator: "Gabriel Ferreira",
   keywords: [
-    "Analista de Suporte de TI",
+    "Suporte de TI",
     "Service Desk",
-    "Automação",
+    "Suporte N2",
+    "Infraestrutura Windows",
+    "Active Directory",
     "PowerShell",
-    "Python",
-    "Desenvolvimento web",
+    "Automação",
   ],
 
   openGraph: {
@@ -81,19 +82,17 @@ export default function RootLayout({ children }: RootLayoutProps) {
         name: "Vitória da Conquista, Bahia, Brasil",
       },
       sameAs: [
-        "https://www.linkedin.com/in/gabriel-ferreira-387070204/",
+        profile.linkedin,
         "https://github.com/gabrielsp20",
       ],
       knowsAbout: [
         "Service Desk",
         "Suporte de TI",
+        "Active Directory",
+        "Microsoft 365",
+        "Redes",
         "PowerShell",
         "Python",
-        "JavaScript",
-        "TypeScript",
-        "React",
-        "Next.js",
-        "PostgreSQL",
       ],
     },
     {
