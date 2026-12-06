@@ -32,7 +32,7 @@
       "period": "jan/2023 – ago/2026",
       "start": "2023-01",
       "responsibilities": [
-        "Mais de 10 mil chamados atendidos no período; 2º lugar da equipe em chamados encerrados em um mês.",
+        "Mais de 10 mil chamados atendidos no período.",
         "Atendimento remoto de incidentes e requisições com priorização por impacto e SLA, em Windows, Microsoft 365, VPN, proxy, periféricos e sistemas do setor de saúde.",
         "Diagnóstico de rede, perfis de usuário, permissões e acessos, com coleta de evidências e escalonamento para campo, infraestrutura, redes ou especialistas.",
         "Criação de procedimentos, scripts e ferramentas internas para padronizar o fechamento e o encaminhamento de chamados e a manutenção de estações."
@@ -148,10 +148,6 @@
     {
       "value": "4+ anos",
       "label": "em suporte corporativo, desde 2022"
-    },
-    {
-      "value": "2º lugar",
-      "label": "da equipe em chamados encerrados em um mês, na SONDA"
     }
   ],
   "automations": [
