@@ -25,10 +25,9 @@ export function HomeOverview() {
               encaminhamento para a equipe responsável quando necessário.
             </p>
             <p>
-              Antes, foram mais de quatro anos na SONDA, onde passei de 10 mil
-              chamados atendidos e cheguei ao 2º lugar da equipe em chamados
-              encerrados em um mês. A trajetória começou na manutenção de
-              dispositivos e no contato direto com clientes.
+              Antes, foram mais de quatro anos na SONDA, onde atendi mais de 10
+              mil chamados. A trajetória começou na manutenção de dispositivos e
+              no contato direto com clientes.
             </p>
             <p className="inline-fact">
               TIVIT · Técnico de Suporte I / Service Desk · Desde ago/2026
