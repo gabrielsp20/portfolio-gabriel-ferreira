@@ -82,7 +82,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
         name: "Vitória da Conquista, Bahia, Brasil",
       },
       sameAs: [
-        "https://www.linkedin.com/in/gabriel-ferreira-387070204/",
+        profile.linkedin,
         "https://github.com/gabrielsp20",
       ],
       knowsAbout: [
